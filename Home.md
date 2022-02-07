@@ -13,14 +13,13 @@ Welcome to the Spell Overflow wiki! This is a clone for Stack Overflow, where us
 ## 4. Features:
 - Adequate styling
 - Smooth, bug-free navigation
-- Adequate and appropriate seed data to demonstrate the feature
-## 5. Additional features 
+- Adequate and appropriate seed data to demonstrate the feature 
 - Ask Questions
 - Answer Questions
 - Search for Questions
 - Upvote / Downvote Answer
-- Bonus Section
-  - Question Categories
-  - Comment on Questions / Answers
-  - Polymorphic Up/Down Votes: Questions, Answers, Comments
-  - Code Snippets in Answers
+## 5. Bonus Section
+- Question Categories
+- Comment on Questions / Answers
+- Polymorphic Up/Down Votes: Questions, Answers, Comments
+- Code Snippets in Answers
