@@ -14,7 +14,7 @@ Welcome to the Spell Overflow wiki! This is a clone for Stack Overflow, where us
 - Adequate styling
 - Smooth, bug-free navigation
 - Adequate and appropriate seed data to demonstrate the feature
-## Additional features 
+## 5. Additional features 
 - Ask Questions
 - Answer Questions
 - Search for Questions
