@@ -51,4 +51,4 @@ Spell Overflow, a Stack Overflow clone, is a website for users to share brief th
 # 8. Bonus Features
 
 * Question Categories.
-* Comment on Questions / Answers.
+* Comment on Answers.
