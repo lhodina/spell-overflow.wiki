@@ -24,14 +24,17 @@ Spell Overflow, a Stack Overflow clone, is a website for users to share brief th
 
 # 5. Search
 
-* Anybody can search.
-* Finds questions and answers related to search input.
+* All users can search for questions.
+* Displays questions related to search input.
 
 # 6. Votes
 
-* Logged in users can vote on any posts.
-* Logged in users can only vote once.
-* Users can change vote.
+* Logged in users can create an upvote for an answer.
+* Logged in users can create a downvote for an answer.
+* Logged in users can delete an upvote for an answer.
+* Logged in users can delete a downvote for an answer.
+* Logged in users can change upvote to downvote (or vice-versa).
+* All users can see total votes on an answer.
 
 
 # 7. Production README
