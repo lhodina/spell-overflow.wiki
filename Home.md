@@ -10,28 +10,29 @@ Spell Overflow, a Stack Overflow clone, is a website for users to share brief th
 * Logged out users are directed to a page displaying several recent questions/answers.
 
 # 2. Hosting on Heroku
-# 3. Spell Overflow
+# 3. Questions
 
-* Logged in users can post question/answers on Spell Overflow.
-* Logged in users can edit and delete their own posts.
-* All users can view a sampling of the most recent question/answers.
+* Logged in users can post question on Spell Overflow.
+* Logged in users can edit and delete their own questions.
+* All users can view a sampling of the most recent questions.
 
-# 4. Comments
+# 4. Answers
 
-* Logged in users can post comments on other user's questions/answers.
-* Logged in users can edit and delete their own questions/answers.
-* All users can view comments on questions/answers.
+* Logged in users can post comments on other user's answers.
+* Logged in users can edit and delete their own answers.
+* All users can view comments on answers.
 
-# 5. Likes
+# 5. Search
 
-* Logged in users can like questions/answers and comments.
-* Logged in users can remove their own questions/answers from Spell Overflow and comments.
-* All users can see how many users have liked a post or comment.
+* Anybody can search.
+* Finds questions and answers related to search input.
 
-# 6. (maybe) Tags
+# 6. Votes
 
-* Logged in users can add tags to their posts.
-* All users can click on tags to view a list of recent posts that contain that tag.
+* Logged in users can vote on any posts.
+* Logged in users can only vote once.
+* Users can change vote.
+
 
 # 7. Production README
 
@@ -46,5 +47,5 @@ Spell Overflow, a Stack Overflow clone, is a website for users to share brief th
 
 # 8. Bonus Features
 
-* Display a list of recent commonly used tags.
-* Users can search for other users to view all of their posts.
+* Question Categories.
+* Comment on Questions / Answers.
