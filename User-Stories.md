@@ -85,54 +85,54 @@ I want to be redirected to the home page as a guest
   - So users can see various viewpoints or ways of doing things.
 
 ### Read answers
-Both non-logged in and logged in users can see all answers to questions displayed below the question showing the answers answering the question.
-So site visitors can find answers to magical questions.
-Answers sorted by most votes 
-Votes visible to all
+- Both non-logged in and logged in users can see all answers to questions displayed below the question showing the answers answering the question.
+  - So site visitors can find answers to magical questions.
+- Answers sorted by most votes 
+- Votes visible to all
 
 ### Updating answers
-Logged in users will see an edit link for their answer so they can edit their answer. 
-A pop-up box or section for their answer will be editable so the user can only change their answer. 
-Users will see a done or cancel link to finalize their edits. (if time permits, we can put the text “edited” next to their edited answers if they edited their answer).
-So logged in users that find better ways or want to provide more specification for their answers can update their answers.
+- Logged in users will see an edit link for their answer so they can edit their answer. 
+- A pop-up box or section for their answer will be editable so the user can only change their answer. 
+- Users will see a done or cancel link to finalize their edits. (if time permits, we can put the text “edited” next to their edited answers if they edited their answer).
+  - So logged in users that find better ways or want to provide more specification for their answers can update their answers.
 
 ### Deleting answers
-Logged in users will see a link to delete their answer if they were the one who created the answer. 
-After clicking on the delete link, answer will be deleted and section will show “answer deleted”. 
-So logged in users that answer questions and no longer want to display their answers can remove them.
+- Logged in users will see a link to delete their answer if they were the one who created the answer. 
+- After clicking on the delete link, answer will be deleted and section will show “answer deleted”. 
+  - So logged in users that answer questions and no longer want to display their answers can remove them.
 
 ## Votes
 ### Upvoting
-As a registered user, I would like to cast an upvote for an answer that I like or agree with.
-When I'm logged in and on a page with answer:
-I can click on the up arrow next to an answer to raise the vote count.
-So that I can show that I agree with the answer.
+- As a registered user, I would like to cast an upvote for an answer that I like or agree with.
+- When I'm logged in and on a page with answer:
+  - I can click on the up arrow next to an answer to raise the vote count.
+    - So that I can show that I agree with the answer.
+
 ### Downvoting
-As a registered user, I would like to cast a downvote for an answer that I don’t like or disagree with.
-When I'm logged in and on a page with answer:
-I can click on the down arrow next to an answer to lower the vote count.
-So that I can show that I disagree with the answer.
+- As a registered user, I would like to cast a downvote for an answer that I don’t like or disagree with.
+- When I'm logged in and on a page with answer:
+  - I can click on the down arrow next to an answer to lower the vote count.
+    - So that I can show that I disagree with the answer.
+
 ### Updating vote
-As a registered user, I would like to change a vote for an answer that I previously voted on.
-When I'm logged in and on a page with an answer that I’ve voted on:
-I can click on the other arrow from what I previously clicked to change my vote.
-So that I can change my mind about voting.
+- As a registered user, I would like to change a vote for an answer that I previously voted on.
+- When I'm logged in and on a page with an answer that I’ve voted on:
+  - I can click on the other arrow from what I previously clicked to change my vote.
+    - So that I can change my mind about voting.
+
 ### Removing vote
-As a registered user, I would like to remove a vote for an answer that I previously voted on.
-When I'm logged in and on a page with an answer that I’ve voted on:
-I can click on the arrow that I previously clicked to remove my vote.
-So that I can change my mind about voting.
+- As a registered user, I would like to remove a vote for an answer that I previously voted on.
+- When I'm logged in and on a page with an answer that I’ve voted on:
+  - I can click on the arrow that I previously clicked to remove my vote.
+    - So that I can change my mind about voting.
 
 ## Search
 ### Create
-As a registered or unregistered user, I would like to search for questions 
-When I'm logged in or logged out and on any page
-I can click on the search bar and input a search term
-So that I can find a question/topic that I am looking for
+- As a registered or unregistered user, I would like to search for questions 
+- When I'm logged in or logged out and on any page
+  - I can click on the search bar and input a search term
+    - So that I can find a question/topic that I am looking for
 ## Read
-When I'm logged in or logged out and on a search result page
-I can see relevant search results
-So that I can find questions/answers I am looking for
-### Update
-### Delete
-# 
+- When I'm logged in or logged out and on a search result page
+  - I can see relevant search results
+    - So that I can find questions/answers I am looking for
