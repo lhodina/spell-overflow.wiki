@@ -1,5 +1,3 @@
-# MVP List
-
 Spell Overflow, a Stack Overflow clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda (magic related).
 # 1. New account creation, log in, log out, and guest/demo login
 
