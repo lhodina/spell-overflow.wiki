@@ -132,7 +132,8 @@ I want to be redirected to the home page as a guest
 - When I'm logged in or logged out and on any page
   - I can click on the search bar and input a search term
     - So that I can find a question/topic that I am looking for
-## Read
+
+### Read
 - When I'm logged in or logged out and on a search result page
   - I can see relevant search results
     - So that I can find questions/answers I am looking for
