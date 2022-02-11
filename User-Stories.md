@@ -47,45 +47,42 @@ I want to be redirected to the home page as a guest
 
 ### Viewing questions
 - As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
+- When I'm on the /questions page:
+  - I can view the ten most recently posted questions.
+    - So that I can read and interact with other users’ questions.
+  - I can view the question title and some of its description. 
+    - So that I can quickly see what the question is about and if it’s relevant to me
+  - I can view how many answers the question has already and how many votes 
+    - So that I can see how popular a question is and if I can add anything helpful to it
+- As a logged in or logged out user, I want to be able to view a specific question and its associated answers, upvotes, and downvotes.
+- When I'm on the /questions/:id page:
+  - I can view the content of the questions, as well as the associated answer and votes.
+    - So that I can read and interact with the question and add my own thoughts if I want.
 
+### Updating questions
+- As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the questions anywhere that question appears.
+- When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  - I can click "Edit" to make permanent changes to questions I have posted.
+    - So that I can fix any errors I make in my questions.
+  - I can click “Edit” to post an update on the question
+    - So that I can inform others if I have tried their solution and if it was successful
 
-### When I'm on the /questions page:
-I can view the ten most recently posted questions.
-So that I can read and interact with other users’ questions.
-I can view the question title and some of its description. 
-So that I can quickly see what the question is about and if it’s relevant to me
-I can view how many answers the question has already and how many votes 
-So that I can see how popular a question is and if I can add anything helpful to it
-As a logged in or logged out user, I want to be able to view a specific question and its associated answers, upvotes, and downvotes.
-
-
-### When I'm on the /questions/:id page:
-I can view the content of the questions, as well as the associated answer and votes.
-So that I can read and interact with the question and add my own thoughts if I want.
-Updating questions
-As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the questions anywhere that question appears.
-When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
-I can click "Edit" to make permanent changes to questions I have posted.
-So that I can fix any errors I make in my questions.
-I can click “Edit” to post an update on the question
-So that I can inform others if I have tried their solution and if it was successful
-Deleting questions
-As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the questions anywhere that question appears.
-When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
-I can click "Delete" to permanently delete a question I have posted.
-So that if I no longer need a question answered it can be removed to save space and I won’t get notifications for i
+### Deleting questions
+- As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the questions anywhere that question appears.
+- When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+  - I can click "Delete" to permanently delete a question I have posted.
+    - So that if I no longer need a question answered it can be removed to save space and I won’t get notifications for it.
 
 ## Answers
-
-As a logged out user, I would like to read answers to questions.
-As a logged in user, I would like to be able to read answers, update answers that I posted, and delete answers that I posted.
+- As a logged out user, I would like to read answers to questions.
+- As a logged in user, I would like to be able to read answers, update answers that I posted, and delete answers that I posted.
 
 ### Create Answers
-Logged in users will see a button or link under the question to provide answers to questions. 
-The bottom of the answers will allow users to upload up to 3 images per answer to the statement. 
-So I can better answer people's questions using both words and illustrations 
-Multiple answers will be stacked on top of each other
-So users can see various viewpoints or ways of doing things.
+- Logged in users will see a button or link under the question to provide answers to questions. 
+- The bottom of the answers will allow users to upload up to 3 images per answer to the statement. 
+  - So I can better answer people's questions using both words and illustrations 
+- Multiple answers will be stacked on top of each other
+  - So users can see various viewpoints or ways of doing things.
 
 ### Read answers
 Both non-logged in and logged in users can see all answers to questions displayed below the question showing the answers answering the question.
