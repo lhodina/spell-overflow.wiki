@@ -12,42 +12,41 @@
     - So that I can try again without needing to refill forms I entered valid data 
 
 ### Read
-As a logged in user, I want to be redirected to view my profile, as well as having the option to view the profiles of others, including questions and answers
-
-As a logged out or unregistered user, I want to be able to search and view questions and answers
-As a registered and unauthorized user, I want to be able to access the log in to the website via a log-in form.
-When I'm on the /login page:
-I would like to be able to enter my email and password on a clearly laid out form.
-I would like the website to log me in upon successful completion of the sign-up form.
-So that I can seamlessly access the site's functionality
-When I enter invalid data on the log-in form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data into.
+- As a logged in user, I want to be redirected to view my profile, as well as having the option to view the profiles of others, including questions and answers
+- As a logged out or unregistered user, I want to be able to search and view questions and answers
+- As a registered and unauthorized user, I want to be able to access the log in to the website via a log-in form.
+- When I'm on the /login page:
+  - I would like to be able to enter my email and password on a clearly laid out form.
+  - I would like the website to log me in upon successful completion of the sign-up form.
+    - So that I can seamlessly access the site's functionality
+- When I enter invalid data on the log-in form:
+  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    - So that I can try again without needing to refill forms I entered valid data into.
 
 ### Update
-As a logged in user, I want to be able to edit my user profile so that I can keep my information up to date, including my bio and statistics
-
+- As a logged in user, I want to be able to edit my user profile so that I can keep my information up to date, including my bio and statistics
 
 ### Delete
-As a logged in user, I want to be able to permanently remove my account, including all my questions and answers
+- As a logged in user, I want to be able to permanently remove my account, including all my questions and answers
 I want to be redirected to the home page as a guest
 
 ## Questions
 ### Create Questions
-As a logged in user, I want to be able to post new questions.
-When I'm on the /new-questions page:
-I can write and submit a new question.
-So that I can ask others for help answering my questions.
-I can write a title for my question
-So that others can easily find my question
-I can write a description for my question
-So that I can provide more information about my question and others will be able to understand the question better.
-I can add up to 3 pictures into the question description
-So that I can provide more info/context to my question so others can understand the question better.
-(Bonus) I can add tags 
-So that my question can be found a different way and reach more people
+- As a logged in user, I want to be able to post new questions.
+- When I'm on the /new-questions page:
+  - I can write and submit a new question.
+    - So that I can ask others for help answering my questions.
+  - I can write a title for my question
+    - So that others can easily find my question
+  - I can write a description for my question
+    - So that I can provide more information about my question and others will be able to understand the question better.
+  - I can add up to 3 pictures into the question description
+    - So that I can provide more info/context to my question so others can understand the question better.
+  - (Bonus) I can add tags 
+    - So that my question can be found a different way and reach more people
+
 ### Viewing questions
-As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
+- As a logged in or logged out user, I want to be able to view a selection of the most recent questions.
 
 
 ### When I'm on the /questions page:
