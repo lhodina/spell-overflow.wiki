@@ -1,15 +1,15 @@
 ## Users
 
 ### Create
-As an unregistered and unauthorized user, I want to be able to add myself as a new user to Spell Overflow by filling out a sign-up form.
-When I'm on the /signup page:
-I would like to be able to enter my first name, last name, email, username, and password
-I would like to be able to set a profile picture.
-I would like the website to log me in upon successful completion of the sign-up form.
-So that I can start asking and answering questions
-When I enter invalid data on the sign-up form:
-I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-So that I can try again without needing to refill forms I entered valid data 
+- As an unregistered and unauthorized user, I want to be able to add myself as a new user to Spell Overflow by filling out a sign-up form.
+- When I'm on the /signup page:
+  - I would like to be able to enter my first name, last name, email, username, and password
+  - I would like to be able to set a profile picture.
+  - I would like the website to log me in upon successful completion of the sign-up form.
+   - So that I can start asking and answering questions
+- When I enter invalid data on the sign-up form:
+  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+   - So that I can try again without needing to refill forms I entered valid data 
 
 ### Read
 As a logged in user, I want to be redirected to view my profile, as well as having the option to view the profiles of others, including questions and answers
