@@ -1,5 +1,3 @@
-# User-facing routes
-
 ## /login
 ### Log In Page
 This page displays a log in form
