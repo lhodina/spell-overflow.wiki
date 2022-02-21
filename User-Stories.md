@@ -2,7 +2,7 @@
 
 ### Create
 - As an unregistered and unauthorized user, I want to be able to add myself as a new user to Spell Overflow by filling out a sign-up form.
-- When I'm on the /signup page:
+- When I'm on the /users/signup page:
   - I would like to be able to enter my first name, last name, email, username, and password
   - I would like to be able to set a profile picture.
   - I would like the website to log me in upon successful completion of the sign-up form.
@@ -15,7 +15,7 @@
 - As a logged in user, I want to be redirected to view my profile, as well as having the option to view the profiles of others, including questions and answers
 - As a logged out or unregistered user, I want to be able to search and view questions and answers
 - As a registered and unauthorized user, I want to be able to access the log in to the website via a log-in form.
-- When I'm on the /login page:
+- When I'm on the /users/login page:
   - I would like to be able to enter my email and password on a clearly laid out form.
   - I would like the website to log me in upon successful completion of the sign-up form.
     - So that I can seamlessly access the site's functionality
@@ -33,7 +33,7 @@ I want to be redirected to the home page as a guest
 ## Questions
 ### Create Questions
 - As a logged in user, I want to be able to post new questions.
-- When I'm on the /new-questions page:
+- When I'm on the /questions/new page:
   - I can write and submit a new question.
     - So that I can ask others for help answering my questions.
   - I can write a title for my question
@@ -61,7 +61,7 @@ I want to be redirected to the home page as a guest
 
 ### Updating questions
 - As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the questions anywhere that question appears.
-- When I'm on the /questions, /questions/:id, or /users/:id/questions pages:
+- When I'm on the /questions or /questions/:id pages:
   - I can click "Edit" to make permanent changes to questions I have posted.
     - So that I can fix any errors I make in my questions.
   - I can click “Edit” to post an update on the question
